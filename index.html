@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="es-MX" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Goyo go — Movilidad UNAM por y para universitarios</title>
+  <meta name="description" content="Goyo go es la plataforma de movilidad exclusiva para la comunidad UNAM. Viaja y conduce con seguridad, verificación @unam.mx y rutas por campus." />
+  <meta name="theme-color" content="#0b2a63" />
+  <link rel="icon" href="./assets/favicon.ico" />
+  <!-- Hoja de estilos principal -->
+  <link rel="stylesheet" href="./css/styles.css" />
+  <!-- Preconexión de fuentes del sistema (sin dependencias externas) -->
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+</head>
+<body>
+  <!-- Enlace de salto para accesibilidad -->
+  <a class="skiplink" href="#contenido">Saltar al contenido</a>
+
+  <!-- Barra informativa -->
+  <div class="topbar" role="status">
+    <span>Beta cerrada · Acceso exclusivo con correo <strong>@unam.mx</strong></span>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="./">
+        <!-- Puedes reemplazar por un SVG en ./assets/logo.svg cuando lo tengas -->
+        <span class="brand-mark" aria-hidden="true">🦁</span>
+        <span class="brand-text">Goyo go</span>
+      </a>
+
+      <nav class="nav" aria-label="Principal">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Abrir menú">
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <ul class="nav-menu" id="navMenu">
+          <li class="nav-item"><a href="./pages/viaja/index.html">Viaja</a></li>
+          <li class="nav-item"><a href="./pages/conduce/index.html">Conduce</a></li>
+          <li class="nav-item has-sub">
+            <button class="nav-sub-toggle" aria-expanded="false">Campus</button>
+            <ul class="nav-submenu">
+              <li><a href="./pages/campus/ciudad-universitaria.html">Ciudad Universitaria</a></li>
+              <li><a href="./pages/campus/acatlan.html">FES Acatlán</a></li>
+              <li><a href="./pages/campus/aragon.html">FES Aragón</a></li>
+              <li><a href="./pages/campus/zaragoza.html">FES Zaragoza</a></li>
+              <li><a href="./pages/campus/otras.html">Otros planteles</a></li>
+            </ul>
+          </li>
+          <li class="nav-item"><a href="./pages/seguridad/index.html">Seguridad</a></li>
+          <li class="nav-item"><a href="./pages/tarifas/index.html">Tarifas</a></li>
+          <li class="nav-item"><a href="./pages/faq/index.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-cta">
+        <button id="themeToggle" class="btn btn-ghost" aria-pressed="false" aria-label="Cambiar tema">Tema</button>
+        <a class="btn btn-outline" href="./pages/auth/iniciar-sesion.html">Iniciar sesión</a>
+        <a class="btn btn-primary" href="./pages/auth/registro.html">Regístrate</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="contenido">
+    <div class="container hero-inner">
+      <div class="hero-copy" data-animate>
+        <h1>Movilidad entre <span class="highlight">universitarios UNAM</span></h1>
+        <p>Muévete seguro entre campus y zonas aledañas. Conductores verificados, precios transparentes y una comunidad que se cuida.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="./pages/viaja/index.html">Quiero viajar</a>
+          <a class="btn btn-outline" href="./pages/conduce/index.html">Quiero conducir</a>
+        </div>
+        <ul class="badges">
+          <li>Verificación @unam.mx</li>
+          <li>Rutas por campus</li>
+          <li>Soporte 24/7</li>
+        </ul>
+      </div>
+      <div class="hero-media" aria-hidden="true" data-animate>
+        <!-- Placeholder: reemplaza por una imagen en ./assets/hero.png cuando la tengas -->
+        <div class="hero-card">
+          <div class="hero-map-sim">
+            <div class="pin pin-a"></div>
+            <div class="pin pin-b"></div>
+            <div class="route"></div>
+          </div>
+          <div class="hero-meta">
+            <strong>Próximo viaje</strong>
+            <span>CU → Copilco (8 min)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-blob" aria-hidden="true"></div>
+  </section>
+
+  <!-- Beneficios -->
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title" data-animate>Hecho por y para la comunidad</h2>
+      <div class="grid-3">
+        <article class="card" data-animate>
+          <h3>Acceso seguro</h3>
+          <p>Registro exclusivo con correo institucional <strong>@unam.mx</strong> y verificación de identidad.</p>
+        </article>
+        <article class="card" data-animate>
+          <h3>Rutas por campus</h3>
+          <p>Preajustes de origen/destino por plantel y horarios típicos de entrada/salida.</p>
+        </article>
+        <article class="card" data-animate>
+          <h3>Transparencia</h3>
+          <p>Tarifas claras, estimador de costo antes de confirmar y opción de dividir pago.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Campus destacados -->
+  <section class="campus">
+    <div class="container">
+      <h2 class="section-title" data-animate>Explora por campus</h2>
+      <div class="grid-4">
+        <a class="campus-card" href="./pages/campus/ciudad-universitaria.html" data-animate>
+          <span class="campus-tag">CDMX</span>
+          <strong>Ciudad Universitaria</strong>
+          <span class="campus-meta">Rutas populares: Metro Copilco, Miguel Ángel de Quevedo</span>
+        </a>
+        <a class="campus-card" href="./pages/campus/acatlan.html" data-animate>
+          <span class="campus-tag">EdoMex</span>
+          <strong>FES Acatlán</strong>
+          <span class="campus-meta">Rutas populares: Toreo, Periférico</span>
+        </a>
+        <a class="campus-card" href="./pages/campus/aragon.html" data-animate>
+          <span class="campus-tag">EdoMex</span>
+          <strong>FES Aragón</strong>
+          <span class="campus-meta">Rutas populares: Metro Neza, Pantitlán</span>
+        </a>
+        <a class="campus-card" href="./pages/campus/zaragoza.html" data-animate>
+          <span class="campus-tag">CDMX</span>
+          <strong>FES Zaragoza</strong>
+          <span class="campus-meta">Rutas populares: Línea A, Ermita</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cómo funciona -->
+  <section class="how">
+    <div class="container">
+      <h2 class="section-title" data-animate>¿Cómo funciona?</h2>
+      <ol class="steps">
+        <li data-animate><span class="step">1</span> Crea tu cuenta con <strong>@unam.mx</strong>.</li>
+        <li data-animate><span class="step">2</span> Verifica tu identidad y tipo de usuario (conductor o pasajero).</li>
+        <li data-animate><span class="step">3</span> Elige campus, horario y ruta sugerida.</li>
+        <li data-animate><span class="step">4</span> Confirma el viaje con tarifa estimada.</li>
+      </ol>
+      <div class="how-cta" data-animate>
+        <a class="btn btn-primary" href="./pages/auth/registro.html">Comenzar ahora</a>
+        <a class="btn btn-ghost" href="./pages/seguridad/index.html">Conoce nuestras medidas de seguridad</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="./">
+          <span class="brand-mark" aria-hidden="true">🦁</span>
+          <span class="brand-text">Goyo go</span>
+        </a>
+        <p class="foot-note">Movilidad universitaria. Construido por y para la comunidad UNAM.</p>
+      </div>
+      <div>
+        <h4>Producto</h4>
+        <ul>
+          <li><a href="./pages/viaja/index.html">Viaja</a></li>
+          <li><a href="./pages/conduce/index.html">Conduce</a></li>
+          <li><a href="./pages/tarifas/index.html">Tarifas</a></li>
+          <li><a href="./pages/campus/index.html">Campus</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Compañía</h4>
+        <ul>
+          <li><a href="./pages/nosotros/index.html">Nosotros</a></li>
+          <li><a href="./pages/prensa/index.html">Prensa</a></li>
+          <li><a href="./pages/embajadores/index.html">Embajadores</a></li>
+          <li><a href="./pages/soporte/index.html">Soporte</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="./pages/seguridad/index.html">Seguridad</a></li>
+          <li><a href="./pages/legal/terminos.html">Términos</a></li>
+          <li><a href="./pages/legal/privacidad.html">Privacidad</a></li>
+          <li><a href="./pages/legal/cookies.html">Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-base">
+      <div class="container footer-base-inner">
+        <small>© <span id="year"></span> Goyo go · Hecho en México</small>
+        <nav aria-label="Secundario">
+          <a href="./pages/mapa-sitio.html">Mapa del sitio</a>
+          <a href="./pages/estado/index.html">Estado del servicio</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script principal -->
+  <script src="./js/app.js" defer></script>
+</body>
+</html>
